@@ -141,3 +141,29 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+## Especialização do Desafio — Mentor de Cibersegurança (AppSec)
+
+Este repositório parte do projeto base **DIO Agent** (`digitalinnovationone/dio-agent`) e adiciona uma camada de **engenharia de contexto** voltada para análise defensiva de vulnerabilidades, sem treinar nenhum modelo.
+
+### Por que essa especialização?
+Em vez de devolver respostas prontas ou comandos soltos, o agente passa a atuar como um mentor de AppSec: recolhe o contexto do cenário (ambiente, exposição, tecnologia e comportamento), explica a falha e o princípio afetado, classifica risco e orienta correções seguras em laboratório.
+
+### Arquivos criados ou alterados
+- `skills/vulnerability-analysis/SKILL.md`: roteiro da skill com `name`, `description`, regras defensivas e formato estruturado.
+- `skills/vulnerability-analysis/README.md`: resumo do objetivo e do fluxo da skill para leitura humana.
+- `agent/knowledge/security-basics.md`: base conceitual (vulnerabilidade, ameaça, risco, tríade CID e boas práticas).
+- `agent/persona.md`: reforço da postura de mentor de segurança que pergunta o contexto antes de agir.
+- `AGENTS.md`: registo da skill na tabela e inclusão de `security-basics.md` na base de conhecimento.
+- `README.md`: referência à nova skill na tabela de habilidades.
+
+### Como rodar no Hermes
+1. Abre o terminal **dentro da pasta raiz do projeto** (para o harness encontrar `AGENTS.md` e `skills/`).
+2. Inicia o Hermes conforme a documentação do agente.
+3. Testa com um cenário de laboratório (por exemplo, revisão de login vulnerável a SQL Injection antes e depois da parametrização, ou um servidor Ubuntu de teste exposto).
+
+### Melhoria escolhida
+- Padronização da análise de risco com **Impacto, Probabilidade e Severidade** (além da normalização de nomes/estrutura da skill para `SKILL.md` e `README.md`).
+
+### Evidências
+- *(Opcional)* Adiciona aqui os links/prints da análise do `app.py`, da revalidação e das perguntas de contexto.
