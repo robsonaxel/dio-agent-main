@@ -166,4 +166,9 @@ Em vez de devolver respostas prontas ou comandos soltos, o agente passa a atuar 
 - Padronização da análise de risco com **Impacto, Probabilidade e Severidade** (além da normalização de nomes/estrutura da skill para `SKILL.md` e `README.md`).
 
 ### Evidências
-- *(Opcional)* Adiciona aqui os links/prints da análise do `app.py`, da revalidação e das perguntas de contexto.
+- ![Evidência 01](evidencias/foto-01.png)
+- ![Evidência 02](evidencias/foto-02.png)
+- ![Evidência 03](evidencias/foto-03.png)
+- ![Evidência 04](evidencias/foto-04.png)
+- ![Evidência 05](evidencias/foto-05.png)
+- ![Evidência 06](evidencias/foto-06.png)
